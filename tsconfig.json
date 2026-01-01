@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "baseUrl": "./src",
+    "paths": {
+      "@db": ["db"],
+      "@db/*": ["db/*"],
+      "@features": ["features"],
+      "@features/*": ["features/*"],
+    }
+  },
+  "extends": "expo/tsconfig.base"
+}
